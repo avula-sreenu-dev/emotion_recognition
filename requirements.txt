@@ -1,0 +1,8 @@
+# EmotionRecognition — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+tensorflow>=2.13.0       # CNN model building and training
+opencv-python>=4.8.0     # webcam + Haar cascade face detection
+scikit-learn>=1.3.0      # train/val split, class weights, metrics
+numpy>=1.24.0            # array operations
+matplotlib>=3.7.0        # training curves + confusion matrix plots

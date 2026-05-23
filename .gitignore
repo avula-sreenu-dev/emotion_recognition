@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+
+# ML files
+*.h5
+*.keras
+*.pth
+*.pt
+
+# Data
+data/
+processed/
+*.zip
+
+# Outputs
+model/
+plots/
